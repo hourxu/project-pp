@@ -87,7 +87,7 @@
     ]
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20260111.0",
+    "@cloudflare/workers-types": "^4.20260702.1",
     "@emotion/babel-plugin": "^11.13.5",
     "@playwright/experimental-ct-react": "1.57.0",
     "@playwright/test": "1.57.0",
